@@ -1,0 +1,376 @@
+
+/* CarXpress brand refinements: logo-matched forest green, sunshine yellow and clean white */
+:root{--cx-green:#17643a;--cx-green-deep:#104528;--cx-gold:#f2c51d;--cx-ink:#173b27;--cx-soft:#f6f9ef;--primary:#17643a;--primary-foreground:#fff;--secondary:#f2c51d;--secondary-foreground:#173b27;--accent:#fff6c9;--accent-foreground:#104528;--deep:#103b26;--muted:#f6f9ef;--border:#dce8d8;--soft-shadow:0 12px 34px rgba(18,72,39,.10)}
+body{font-family:var(--font-sans),Arial,sans-serif;color:#203629}
+.header,.footer{border-color:#dce8d8}
+.brand-name,.hero h1,.section h2,.page-title h1{letter-spacing:-.035em}
+.header .logo{border:2px solid #f2c51d;box-shadow:0 4px 13px rgba(16,69,40,.13)}
+.desktop-nav a,.footer a,.header-book a,.btn,.button{transition:color .25s,background .25s,transform .3s,box-shadow .3s}
+.desktop-nav a:hover,.footer a:hover{color:#17643a;transform:translateY(-2px)}
+/* Fix broken narrow intro column: the inherited section-heading grid was squeezing its paragraph */
+.cx-detail-heading{display:block!important;width:min(100%,850px)!important;max-width:850px!important;margin:0 auto 44px!important;text-align:center!important;grid-template-columns:none!important;gap:0!important}
+.cx-detail-heading .eyebrow{display:inline-flex!important;align-items:center;justify-content:center;white-space:nowrap;padding:9px 16px!important;background:#fff4b8!important;color:#14552f!important;border:1px solid #f2d65b}
+.cx-detail-heading h2{display:block!important;width:100%!important;max-width:100%!important;margin:18px auto 14px!important;font-size:clamp(30px,4.2vw,48px)!important;line-height:1.12!important;color:#104528!important}
+.cx-detail-heading p{display:block!important;width:min(100%,680px)!important;max-width:680px!important;margin:0 auto!important;font-size:16px!important;line-height:1.8!important;color:#58685d!important;text-align:center!important}
+.cx-detail-row,.cx-extra-card,.service-card,.gallery-grid>* , .review-card,.feature-card,.step-card{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .3s!important}
+.cx-detail-row:hover,.cx-extra-card:hover,.service-card:hover,.gallery-grid>*:hover,.review-card:hover,.feature-card:hover,.step-card:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(16,69,40,.15)!important;border-color:#e8c92e!important}
+.cx-detail-photo,.cx-extra-photo{overflow:hidden}
+.cx-detail-photo img,.cx-extra-photo img,.hero-image,.gallery-grid img,.service-card img{transition:transform .65s cubic-bezier(.2,.8,.2,1),filter .45s!important}
+.cx-detail-row:hover .cx-detail-photo img,.cx-extra-card:hover .cx-extra-photo img,.gallery-grid>*:hover img,.service-card:hover img{transform:scale(1.07);filter:saturate(1.08)}
+.hero{overflow:hidden}.hero-image{transform:scale(1.001)}.hero:hover .hero-image{transform:scale(1.035)}
+button,a{ -webkit-tap-highlight-color:transparent }
+.header-book a{background:#17643a!important;color:#fff!important;box-shadow:0 7px 16px rgba(23,100,58,.18)!important}
+.header-book a:hover{background:#104528!important;transform:translateY(-3px);box-shadow:0 12px 22px rgba(23,100,58,.25)!important}
+/* Five additional image-led home sections */
+.cx-extra-care{background:linear-gradient(180deg,#f7faef,#fff);overflow:hidden}
+.cx-extra-heading{display:block;width:min(100%,780px);margin:0 auto 34px;text-align:center}
+.cx-extra-heading .eyebrow{display:inline-flex;padding:8px 15px;border-radius:99px;background:#fff3b0;color:#14552f;font-size:11px;font-weight:850;letter-spacing:.14em}
+.cx-extra-heading h2{margin:16px 0 12px;color:#104528;font-size:clamp(30px,4vw,46px);line-height:1.12}
+.cx-extra-heading p{max-width:650px;margin:0 auto;color:#607064;line-height:1.8}
+.cx-extra-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.cx-extra-card{background:#fff;border:1px solid #e1eadc;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgba(17,65,38,.07)}
+.cx-extra-photo{height:215px;background:#eaf1e5}
+.cx-extra-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.cx-extra-copy{padding:21px 22px 24px}
+.cx-extra-number{display:inline-block;margin-bottom:10px;color:#997800;font-size:10px;font-weight:850;letter-spacing:.14em}
+.cx-extra-copy h3{margin:0 0 10px;color:#104528;font-size:21px;line-height:1.25}
+.cx-extra-copy p{margin:0 0 16px;color:#627166;font-size:14px;line-height:1.75}
+.cx-detail-link{display:inline-flex;align-items:center;gap:8px;color:#17643a;font-size:13px;font-weight:800;text-decoration:none}
+.cx-detail-link:hover{color:#9a7900;gap:12px}
+@media(max-width:900px){.cx-extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){
+ .cx-detail-heading{padding-inline:8px!important;margin-bottom:25px!important}
+ .cx-detail-heading h2{font-size:30px!important;line-height:1.15!important}
+ .cx-detail-heading p{width:100%!important;font-size:14px!important;line-height:1.75!important}
+ .cx-extra-grid{grid-template-columns:1fr;gap:17px}
+ .cx-extra-photo{height:220px}
+ .cx-extra-copy{padding:18px 18px 21px}
+ .mobile-nav{isolation:isolate;overflow:visible!important;perspective:700px}
+ .mobile-nav a{min-height:54px!important;padding:8px 3px!important;border-radius:17px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:5px!important;position:relative;transform-style:preserve-3d;will-change:transform;transition:transform .28s cubic-bezier(.2,.9,.25,1.35),box-shadow .28s,background .28s,color .28s!important}
+ .mobile-nav a:hover,.mobile-nav a:focus-visible{transform:translateY(-9px) scale(1.09) rotateX(7deg)!important;box-shadow:0 12px 18px rgba(16,69,40,.2),inset 0 2px 0 #fff!important;z-index:4}
+ .mobile-nav a:active{transform:translateY(-3px) scale(.96)!important}
+ .mobile-nav a svg{width:22px!important;height:22px!important;transition:transform .28s,filter .28s!important}
+ .mobile-nav a:hover svg{transform:translateY(-2px) scale(1.13);filter:drop-shadow(0 3px 2px rgba(16,69,40,.22))}
+ .mobile-nav a[data-status=active]{outline:1px solid rgba(242,197,29,.65)}
+ .mobile-nav .whatsapp{border:1px solid rgba(242,197,29,.7)!important}
+ .mobile-nav .whatsapp:hover{transform:translateY(-11px) scale(1.12) rotateX(8deg)!important}
+ .header{position:sticky;top:0;z-index:1000}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* CarXpress interaction pass: consistent lift, depth and tactile feedback across every page */
+:root{--cx-green:#17643a;--cx-green-deep:#104528;--cx-gold:#f2c51d;--cx-ink:#173b27}
+/* All content blocks and interactive text elements respond smoothly */
+.section,.page-title,.hero,.trust-row,.cta-row,.footer-grid>div,
+.about-grid>*,.feature-grid>*,.steps>*,.highlight-row>*,.contact-grid>*,
+.booking-form>*,.review-empty,.address-map,.service-card,.feature-card,
+.step-card,.review-card,.gallery-item,.gallery-grid>*,.cx-detail-row,
+.cx-extra-card,.trust-item,.about-visual,.about-copy,.service-intro,
+.contact-card,.contact-info>*,.footer-links a,.socials a{
+  transition:transform .34s cubic-bezier(.2,.8,.2,1),box-shadow .34s ease,
+  border-color .3s ease,background-color .3s ease,color .25s ease,filter .3s ease!important;
+}
+.service-card,.feature-card,.step-card,.review-card,.gallery-item,.gallery-grid>*,
+.cx-detail-row,.cx-extra-card,.trust-item,.contact-card,.review-empty,
+.about-visual,.about-copy,.feature-grid>*,.steps>*,.contact-grid>*{
+  transform:translateZ(0);transform-style:preserve-3d;backface-visibility:hidden;
+}
+.service-card img,.feature-card img,.step-card img,.review-card img,.gallery-item img,
+.gallery-grid img,.about-visual img,.contact-card img,.cx-detail-photo img,.cx-extra-photo img{
+  transition:transform .55s cubic-bezier(.2,.8,.2,1),filter .4s ease!important;
+}
+button,.btn,.button,a.header-book,.socials a,.footer-links a,.cx-detail-link{
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease,
+  background-color .25s ease,color .25s ease,border-color .25s ease!important;
+}
+@media(hover:hover) and (pointer:fine){
+ .service-card:hover,.feature-card:hover,.step-card:hover,.review-card:hover,
+ .gallery-item:hover,.gallery-grid>*:hover,.cx-detail-row:hover,.cx-extra-card:hover,
+ .trust-item:hover,.contact-card:hover,.review-empty:hover,.about-visual:hover,
+ .about-copy:hover,.feature-grid>*:hover,.steps>*:hover,.contact-grid>*:hover{
+   transform:translateY(-8px) perspective(900px) rotateX(1.2deg)!important;
+   box-shadow:0 18px 36px rgba(16,69,40,.16),0 4px 10px rgba(16,69,40,.07)!important;
+   border-color:rgba(242,197,29,.8)!important;
+ }
+ .service-card:hover img,.gallery-item:hover img,.gallery-grid>*:hover img,
+ .about-visual:hover img,.cx-detail-row:hover img,.cx-extra-card:hover img{
+   transform:scale(1.055);filter:saturate(1.12) contrast(1.025);
+ }
+ .section h2:hover,.section h3:hover,.page-title h1:hover,.hero h1:hover,
+ .cx-extra-copy h3:hover,.cx-detail-copy h3:hover{
+   color:var(--cx-green)!important;text-shadow:0 5px 18px rgba(23,100,58,.12);
+   transform:translateY(-2px);transition:color .25s,transform .25s,text-shadow .25s;
+ }
+ button:hover,.btn:hover,.button:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(16,69,40,.2)!important}
+}
+/* Touch devices get visible press feedback too; no hover-only interactions */
+@media(hover:none),(pointer:coarse){
+ .service-card:active,.feature-card:active,.step-card:active,.review-card:active,
+ .gallery-item:active,.gallery-grid>*:active,.cx-detail-row:active,.cx-extra-card:active,
+ .trust-item:active,.contact-card:active,.review-empty:active,.about-visual:active,
+ .about-copy:active,.feature-grid>*:active,.steps>*:active,.contact-grid>*:active{
+   transform:scale(.985)!important;box-shadow:0 9px 20px rgba(16,69,40,.15)!important;
+   border-color:var(--cx-gold)!important;
+ }
+ button:active,.btn:active,.button:active,a:active{filter:brightness(.96)}
+ .service-card:active img,.gallery-item:active img,.cx-detail-row:active img,.cx-extra-card:active img{transform:scale(1.025)}
+}
+/* Rounded floating mobile dock: active page is green/yellow; hover/press rises in 3D */
+@media(max-width:767px){
+ .mobile-nav{perspective:900px;transform:translateZ(0);isolation:isolate}
+ .mobile-nav a{overflow:visible!important;transform-origin:center bottom;transform-style:preserve-3d;will-change:transform;outline:none!important}
+ .mobile-nav a.is-current,.mobile-nav a[aria-current="page"],.mobile-nav a[data-status="active"]{
+   background:linear-gradient(145deg,#17643a 0%,#104528 100%)!important;
+   color:#fff!important;border:1px solid rgba(242,197,29,.9)!important;
+   box-shadow:0 7px 15px rgba(16,69,40,.28),inset 0 1px 0 rgba(255,255,255,.28),inset 0 -3px 5px rgba(0,0,0,.13)!important;
+ }
+ .mobile-nav a.is-current svg,.mobile-nav a[aria-current="page"] svg,.mobile-nav a[data-status="active"] svg{color:#f8d735!important;filter:drop-shadow(0 2px 3px rgba(0,0,0,.22))}
+ .mobile-nav a:not(.whatsapp):not(.is-current){background:rgba(255,255,255,.72)!important;color:#385545!important}
+ .mobile-nav a:not(.whatsapp):not(.is-current):active,
+ .mobile-nav a:not(.whatsapp):not(.is-current):focus-visible{
+   background:linear-gradient(145deg,#17643a,#104528)!important;color:#fff!important;
+   transform:translateY(-7px) scale(1.09) rotateX(8deg)!important;
+   box-shadow:0 12px 19px rgba(16,69,40,.28),inset 0 1px 0 rgba(255,255,255,.3)!important;
+ }
+ .mobile-nav a.is-current:active,.mobile-nav a.is-current:focus-visible{
+   transform:translateY(-8px) scale(1.1) rotateX(8deg)!important;
+   box-shadow:0 14px 22px rgba(16,69,40,.32),inset 0 2px 0 rgba(255,255,255,.28)!important;
+ }
+ .mobile-nav a svg{transition:transform .28s cubic-bezier(.2,.9,.25,1.35),filter .28s!important}
+ .mobile-nav a:active svg,.mobile-nav a:focus-visible svg{transform:translateY(-2px) scale(1.16)!important}
+ .mobile-nav .whatsapp{background:linear-gradient(145deg,#f7dc63,#e8bd28)!important;color:#173b27!important;border:1px solid rgba(255,255,255,.9)!important}
+}
+@media(hover:hover) and (pointer:fine) and (max-width:767px){
+ .mobile-nav a:hover{z-index:5;transform:translateY(-9px) scale(1.1) rotateX(8deg)!important;background:linear-gradient(145deg,#17643a,#104528)!important;color:#fff!important;box-shadow:0 13px 20px rgba(16,69,40,.28),inset 0 1px 0 rgba(255,255,255,.3)!important}
+ .mobile-nav a:hover svg{transform:translateY(-2px) scale(1.16)!important;color:#f8d735!important}
+ .mobile-nav a.is-current:hover{background:linear-gradient(145deg,#1c7544,#104528)!important}
+}
+@media(prefers-reduced-motion:reduce){.service-card,.feature-card,.step-card,.review-card,.gallery-item,.gallery-grid>*,.cx-detail-row,.cx-extra-card,.mobile-nav a{transition:none!important}}
+
+/* FINAL ACCESSIBILITY / CONTRAST FIX — prevent text blending into branded backgrounds */
+:root{
+  --primary:#17643a;
+  --primary-foreground:#ffffff;
+  --secondary:#f2c51d;
+  --secondary-foreground:#173b27;
+  --accent:#fff2a8;
+  --accent-foreground:#173b27;
+  --foreground:#203629;
+  --muted-foreground:#596b60;
+}
+/* Solid green actions always use white text; yellow actions always use deep green text. */
+a.bg-primary,button.bg-primary,.bg-primary,
+a[class~="bg-primary"],button[class~="bg-primary"]{
+  background:#17643a!important;color:#fff!important;
+}
+a.bg-primary *,button.bg-primary *, .bg-primary svg{color:inherit!important}
+a.bg-secondary,button.bg-secondary,.bg-secondary,
+a[class~="bg-secondary"],button[class~="bg-secondary"]{
+  background:#f2c51d!important;color:#173b27!important;
+}
+a.bg-secondary *,button.bg-secondary *, .bg-secondary svg{color:inherit!important}
+/* Service enquiry links were inheriting an olive/low-contrast text colour. */
+.cx-detail-link{
+  display:inline-flex!important;align-items:center;justify-content:center;gap:9px;
+  min-height:44px;padding:11px 19px!important;border-radius:999px!important;
+  background:#f2c51d!important;color:#173b27!important;
+  border:1px solid #d5aa08!important;font-weight:850!important;
+  text-decoration:none!important;box-shadow:0 6px 15px rgba(87,68,0,.16)!important;
+}
+.cx-detail-link:visited{color:#173b27!important}
+.cx-detail-link:hover,.cx-detail-link:focus-visible{
+  background:#17643a!important;color:#fff!important;border-color:#104528!important;
+  transform:translateY(-3px)!important;box-shadow:0 11px 22px rgba(16,69,40,.22)!important;
+}
+.cx-detail-link:hover svg,.cx-detail-link:focus-visible svg{color:#f8d735!important}
+/* Ensure all text remains legible on the pale cards and section surfaces. */
+.cx-detail-copy h2,.cx-detail-copy h3,.cx-extra-copy h2,.cx-extra-copy h3,
+.cx-detail-row h2,.cx-detail-row h3,.cx-extra-card h2,.cx-extra-card h3,
+.service-card h2,.service-card h3,.feature-card h2,.feature-card h3,
+.step-card h2,.step-card h3,.review-card h2,.review-card h3,
+.contact-card h2,.contact-card h3{color:#104528!important}
+.cx-detail-copy p,.cx-extra-copy p,.cx-detail-row p,.cx-extra-card p,
+.service-card p,.feature-card p,.step-card p,.review-card p,.contact-card p{
+  color:#53645a!important;
+}
+.cx-detail-number,.cx-extra-number,.eyebrow{color:#765d00}
+/* Text on dark hero/footer/green surfaces must stay white, not inherit dark body text. */
+.hero,.hero-content,.hero-content p,.hero-content h1,.hero-content .eyebrow,
+.footer,.footer p,.footer h3,.footer a,.footer-bottom,
+.mobile-nav .whatsapp{ text-shadow:none }
+.hero-content,.hero-content h1,.hero-content p,.hero-content .eyebrow,
+.hero-content .eyebrow svg{color:#fff!important}
+.footer,.footer p,.footer h3,.footer a,.footer-bottom{color:#f7fbf7}
+.footer a:hover{color:#f8d735!important}
+/* Outline / transparent hero actions use a readable foreground and visible border. */
+a.border-hero-foreground\/40{color:#fff!important;border-color:rgba(255,255,255,.72)!important}
+a.border-hero-foreground\/40:hover{background:rgba(255,255,255,.16)!important;color:#fff!important}
+/* Focus states remain clear for keyboard and touch users. */
+a:focus-visible,button:focus-visible{outline:3px solid #e2b900!important;outline-offset:3px!important}
+@media(max-width:767px){
+ .cx-detail-link{min-height:46px;padding:12px 17px!important;font-size:13px!important}
+ .cx-detail-copy p,.cx-extra-copy p{color:#4e6155!important}
+}
+
+
+/* =========================================================
+   CARXPRESS GOLD + GREEN BRAND SYSTEM
+   Requested visual balance: 60% yellow/gold, 25% green,
+   10% white and 5% black. Applied consistently site-wide.
+   ========================================================= */
+:root{
+ --cx-yellow:#FFD21F;
+ --cx-gold:#E9A900;
+ --cx-gold-deep:#C98B00;
+ --cx-green:#218447;
+ --cx-green-deep:#145B32;
+ --cx-white:#FFFFFF;
+ --cx-black:#151515;
+ --primary:#218447;
+ --primary-foreground:#fff;
+ --secondary:#FFD21F;
+ --secondary-foreground:#151515;
+ --accent:#FFF0A6;
+ --accent-foreground:#145B32;
+ --foreground:#151515;
+ --muted:#FFF8D9;
+ --muted-foreground:#444;
+ --border:#E9C64A;
+ --deep:#145B32;
+ --soft-shadow:0 12px 32px rgba(20,91,50,.13);
+}
+html,body{background:#fff;color:var(--cx-black)}
+body{accent-color:var(--cx-green)}
+/* Gold is the dominant brand surface; green anchors the structure. */
+.topline{background:linear-gradient(100deg,var(--cx-gold),var(--cx-yellow))!important;color:var(--cx-black)!important;font-weight:800}
+.topline a,.topline span,.topline svg{color:var(--cx-black)!important}
+.header{background:var(--cx-white)!important;border-bottom:4px solid var(--cx-yellow)!important;box-shadow:0 5px 18px rgba(21,21,21,.08)}
+.desktop-nav a{color:var(--cx-green-deep)!important;font-weight:750}
+.desktop-nav a:hover,.desktop-nav a[aria-current="page"]{color:var(--cx-gold-deep)!important}
+.header-book a,.btn-primary,.button-primary{background:var(--cx-yellow)!important;color:var(--cx-black)!important;border:2px solid var(--cx-gold)!important;font-weight:850!important}
+.header-book a:hover,.btn-primary:hover,.button-primary:hover{background:var(--cx-green)!important;color:#fff!important;border-color:var(--cx-green-deep)!important}
+.brand-name em{color:var(--cx-gold-deep)!important}
+.brand-name{color:var(--cx-green-deep)!important}
+.brand-sub{color:var(--cx-black)!important}
+.hero{background:var(--cx-green-deep)!important}
+.hero:after{background:linear-gradient(90deg,rgba(20,91,50,.88),rgba(20,91,50,.42),rgba(21,21,21,.12))!important}
+.hero .eyebrow{color:var(--cx-yellow)!important}
+.hero h1 span{color:var(--cx-yellow)!important}
+.hero .actions a:first-child{background:var(--cx-yellow)!important;color:var(--cx-black)!important}
+.hero .actions a:last-child{border-color:#fff!important;color:#fff!important}
+.section:nth-of-type(even),.cx-extra-care,.page-title{background:linear-gradient(135deg,#FFF4B8 0%,#FFE27A 58%,#fff 100%)!important}
+.section:nth-of-type(odd){background:#fff!important}
+.section h2,.page-title h1,.cx-detail-copy h2,.cx-extra-copy h3{color:var(--cx-green-deep)!important}
+.eyebrow,.cx-detail-number,.cx-extra-number{color:var(--cx-gold-deep)!important}
+.service-card,.feature-card,.step-card,.review-card,.gallery-item,.contact-card,.cx-detail-row,.cx-extra-card,.trust-item{
+ background:#fff!important;border:1px solid #E8C64A!important;border-top:5px solid var(--cx-yellow)!important;
+ box-shadow:0 9px 25px rgba(21,21,21,.08)!important
+}
+.service-card h3,.feature-card h3,.step-card h3,.review-card h3,.contact-card h3{color:var(--cx-green-deep)!important}
+.service-card .icon,.feature-card .icon,.step-card .icon{color:var(--cx-green)!important}
+.cx-detail-link{background:var(--cx-yellow)!important;color:var(--cx-black)!important;border-color:var(--cx-gold)!important}
+.cx-detail-link:hover{background:var(--cx-green)!important;color:#fff!important}
+.cta-row,.cta,.booking-section{background:linear-gradient(120deg,var(--cx-green-deep),var(--cx-green))!important;color:#fff!important}
+.cta-row h2,.cta h2,.booking-section h2{color:var(--cx-yellow)!important}
+.footer{background:var(--cx-green-deep)!important;border-top:6px solid var(--cx-yellow)!important;color:#fff!important}
+.footer h3,.footer .brand-name{color:var(--cx-yellow)!important}
+.footer a:hover{color:var(--cx-yellow)!important}
+img:not(.logo){border-color:var(--cx-yellow)}
+.hero-image{filter:saturate(1.04) contrast(1.03)}
+.gallery-grid img,.gallery-item img,.service-card img,.cx-detail-photo img,.cx-extra-photo img,.about-visual img{
+ outline:2px solid rgba(255,210,31,.65);outline-offset:-2px
+}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cx-gold)!important;outline-offset:3px}
+@media(max-width:900px){
+ .topline{display:block!important}
+ .topline .container{min-height:38px!important;display:flex!important;justify-content:center!important;align-items:center!important;gap:14px!important;flex-wrap:nowrap!important;padding:5px 10px!important;width:100%!important}
+ .topline .container>span:first-child{display:none!important}
+ .topline .container>span:nth-child(2){display:flex!important;font-size:11px!important;white-space:nowrap!important}
+ .topline .container>a{display:flex!important;align-items:center!important;gap:6px!important;font-size:12px!important;font-weight:900!important;white-space:nowrap!important}
+ .topline svg{width:14px!important;height:14px!important;flex:none!important}
+ .header{top:0!important}
+}
+@media(max-width:420px){
+ .topline .container{gap:9px!important}
+ .topline .container>span:nth-child(2){font-size:10px!important}
+ .topline .container>a{font-size:11px!important}
+}
+
+
+/* FINAL READABILITY PASS — prevent light text on light backgrounds */
+:root{
+  --cx-text:#171717;
+  --cx-green-text:#145B32;
+  --cx-gold-text:#805600;
+  --cx-light-gold:#FFF1A8;
+  --cx-pale-gold:#FFF9DF;
+}
+body{color:var(--cx-text)!important;background:#fff!important}
+body p,body li,body label,body small{color:#303030}
+.header,.header *:not(svg):not(path){color:var(--cx-green-text)}
+.header .header-book a,.header .header-book a *{color:#171717!important}
+.topline,.topline *{color:#171717!important}
+.section{background:var(--cx-pale-gold)!important}
+.section:nth-of-type(odd){background:#fff!important}
+.section:not(.cta):not(.cta-row):not(.booking-section):not(.dark-section) :is(h1,h2,h3,h4,h5,h6,p,li,label,small,strong,span,a:not(.cx-detail-link)){
+  color:var(--cx-text)!important;
+}
+.section:not(.cta):not(.cta-row):not(.booking-section):not(.dark-section) :is(h1,h2,h3,h4,h5,h6){
+  color:var(--cx-green-text)!important;
+}
+.section:not(.cta):not(.cta-row):not(.booking-section):not(.dark-section) .eyebrow,
+.section:not(.cta):not(.cta-row):not(.booking-section):not(.dark-section) .cx-detail-number,
+.section:not(.cta):not(.cta-row):not(.booking-section):not(.dark-section) .cx-extra-number{
+  color:var(--cx-gold-text)!important;
+}
+.service-card,.feature-card,.step-card,.review-card,.gallery-item,.contact-card,.cx-detail-row,.cx-extra-card,.trust-item{
+  background:#fff!important;color:#171717!important;
+}
+.service-card :is(h1,h2,h3,h4,p,span,li,strong),
+.feature-card :is(h1,h2,h3,h4,p,span,li,strong),
+.step-card :is(h1,h2,h3,h4,p,span,li,strong),
+.review-card :is(h1,h2,h3,h4,p,span,li,strong),
+.contact-card :is(h1,h2,h3,h4,p,span,li,strong),
+.cx-detail-row :is(h1,h2,h3,h4,p,span,li,strong),
+.cx-extra-card :is(h1,h2,h3,h4,p,span,li,strong){
+  color:#242424!important;
+}
+.service-card :is(h2,h3,h4),.feature-card :is(h2,h3,h4),.step-card :is(h2,h3,h4),
+.review-card :is(h2,h3,h4),.contact-card :is(h2,h3,h4),
+.cx-detail-row :is(h2,h3,h4),.cx-extra-card :is(h2,h3,h4){
+  color:var(--cx-green-text)!important;
+}
+.hero,.hero *:not(.hero .actions a:first-child):not(.hero .actions a:first-child *){
+  color:#fff!important;
+}
+.hero .eyebrow,.hero h1 span{color:var(--cx-yellow)!important}
+.hero .actions a:first-child,.header-book a,.btn-primary,.button-primary,.cx-detail-link{
+  background:var(--cx-yellow)!important;color:#171717!important;
+  border:2px solid var(--cx-gold)!important;
+}
+.hero .actions a:first-child *,.header-book a *,.btn-primary *,.button-primary *,.cx-detail-link *{
+  color:#171717!important;
+}
+.hero .actions a:last-child{color:#fff!important;border:2px solid #fff!important}
+.cta-row,.cta,.booking-section,.dark-section{
+  background:linear-gradient(120deg,#145B32,#218447)!important;color:#fff!important;
+}
+.cta-row *,.cta *,.booking-section *,.dark-section *{color:#fff!important}
+.cta-row h1,.cta-row h2,.cta h1,.cta h2,.booking-section h1,.booking-section h2,
+.dark-section h1,.dark-section h2{color:#FFD21F!important}
+.footer,.footer *{color:#fff!important}
+.footer h1,.footer h2,.footer h3,.footer .brand-name,.footer a:hover{color:#FFD21F!important}
+.page-title{background:linear-gradient(120deg,#FFE27A,#FFF6C9)!important}
+.page-title :is(h1,h2,p,span){color:#171717!important}
+.page-title h1{color:#145B32!important}
+a{ text-decoration-color:rgba(20,91,50,.35) }
+a:hover{ text-decoration-color:#C98B00 }
+button:disabled{opacity:.65}
+input,textarea,select{
+  background:#fff!important;color:#171717!important;border:1px solid #A77A00!important;
+}
+input::placeholder,textarea::placeholder{color:#666!important;opacity:1}
+@media(max-width:767px){
+  .section:not(.cta):not(.cta-row):not(.booking-section):not(.dark-section) :is(p,li,span){color:#303030!important}
+  .hero :is(p,li){color:#fff!important}
+}
